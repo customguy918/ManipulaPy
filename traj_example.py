@@ -1,99 +1,67 @@
 #!/usr/bin/env python3
 
-from ManipulaPy.urdf_processor import URDFToSerialManipulator
-from ManipulaPy.kinematics import SerialManipulator
-from ManipulaPy.dynamics import ManipulatorDynamics
-from ManipulaPy.path_planning import TrajectoryPlanning as tp
-from math import pi
 import numpy as np
-from ManipulaPy.singularity import Singularity
+from ManipulaPy.sim import Simulation
+from ManipulaPy.ManipulaPy_data.ur5 import urdf_file as ur5_urdf_file
+import time
+import pybullet as p
+def main():
+    # Define the joint limits for the UR5 robot
+    joint_limits = [
+        (-2 * np.pi, 2 * np.pi),
+        (-2 * np.pi, 2 * np.pi),
+        (-2 * np.pi, 2 * np.pi),
+        (-2 * np.pi, 2 * np.pi),
+        (-2 * np.pi, 2 * np.pi),
+        (-2 * np.pi, 2 * np.pi)
+    ]
 
-# Path to your URDF file
-urdf_file_path = "ur5/ur5/ur5.urdf"
+    # Define the torque limits for the UR5 robot (optional)
+    torque_limits = [
+        (-100, 100),
+        (-100, 100),
+        (-100, 100),
+        (-100, 100),
+        (-100, 100),
+        (-100, 100)
+    ]
 
-# Initialize the URDFToSerialManipulator with the URDF file
-urdf_processor = URDFToSerialManipulator(urdf_file_path)
+    # Initialize the simulation
+    sim = Simulation(
+        urdf_file_path=ur5_urdf_file,
+        joint_limits=joint_limits,
+        torque_limits=torque_limits,
+        time_step=0.01,
+        real_time_factor=1.0
+    )
 
-# Extract the SerialManipulator object
-ur5 = urdf_processor.serial_manipulator
+    # Define a simple joint trajectory for demonstration
+    num_steps = 100
+    joint_trajectory = np.linspace(
+        np.zeros(len(joint_limits)),
+        np.array([np.pi/2, -np.pi/4, np.pi/4, -np.pi/2, np.pi/2, -np.pi/4]),
+        num=num_steps
+    )
 
-# Initialize Singularity Analysis
-singularity_analyzer = Singularity(ur5)
+    try:
+        while True:
+            # Simulate robot motion using the defined trajectory
+            
+            sim.simulate_robot_motion(joint_trajectory)
 
-# Example joint angles (thetalist) for the manipulator
-thetalist = np.array([pi, pi/6, pi/4, -pi/3, -pi/2, -2*pi/3])
-dthetalist = np.array([0.1] * 6)
-ddthetalist = np.array([0.1] * 6)
+            # Allow manual control
+            sim.manual_control()
 
-# Perform forward kinematics using the space frame
-T_space = ur5.forward_kinematics(thetalist, frame='space')
-print("\nForward Kinematics (Space Frame):")
-print(T_space)
+            # Check for reset button press
+            if p.readUserDebugParameter(sim.reset_button) == 1:
+                sim.set_joint_positions(sim.home_position)
 
-# Define joint limits
-Joint_limits = [
-    (-np.pi, np.pi),  # Joint 1
-    (-np.pi/2, np.pi/2),  # Joint 2
-    (-np.pi/2, np.pi/2),  # Joint 3
-    (-np.pi, np.pi/3),  # Joint 4
-    (-np.pi/2, np.pi),  # Joint 5
-    (-np.pi, np.pi)   # Joint 6
-]
+            # Step the simulation
+            p.stepSimulation()
+            time.sleep(sim.time_step / sim.real_time_factor)
+    except KeyboardInterrupt:
+        print("Simulation stopped by user.")
+        sim.close_simulation()
 
-# Initialize the Trajectory Planning object
-trr = tp(ur5, dynamics=urdf_processor.dynamics, joint_limits=Joint_limits, torque_limits=None)
-
-# Generate the joint trajectory
-traj = trr.JointTrajectory(thetastart=[0]*6, thetaend=thetalist, Tf=5, N=10000, method=5)
-positions = traj['positions']
-velocities = traj['velocities']
-accelerations = traj['accelerations']
-
-# Compute inverse dynamics trajectory
-traj_tau = trr.InverseDynamicsTrajectory(positions, velocities, accelerations)
-
-# Use only the initial joint positions and velocities
-initial_thetalist = positions[0]
-initial_dthetalist = velocities[0]
-
-# Perform forward dynamics simulation
-forward_dynamics_result = trr.forward_dynamics_trajectory(
-    thetalist=initial_thetalist,
-    dthetalist=initial_dthetalist,
-    taumat=traj_tau,
-    g=np.array([0, 0, -9.81]),  # Assuming a gravity vector
-    Ftipmat=np.zeros((positions.shape[0], 6)),  # Assuming no external forces
-    dt=0.001,
-    intRes=1000
-)
-
-# Extract the results from the forward dynamics simulation
-thetamat = forward_dynamics_result['positions']
-dthetamat = forward_dynamics_result['velocities']
-ddthetamat = forward_dynamics_result['accelerations']
-
-# Plot the joint trajectory
-trr.plot_trajectory({'positions': thetamat, 'velocities': dthetamat, 'accelerations': ddthetamat}, Tf=5)
-
-# Define start and end configurations for Cartesian trajectory
-Xstart = np.array([
-    [1, 0, 0, 0.5],
-    [0, 1, 0, 0.5],
-    [0, 0, 1, 0.5],
-    [0, 0, 0, 1]
-])
-
-Xend = T_space
-
-# Generate the Cartesian trajectory
-Tf = 5  # Total time of the trajectory in seconds
-N = 100  # Number of points in the trajectory
-method = 5  # Quintic time scaling
-
-cartesian_traj = trr.CartesianTrajectory(Xstart, Xend, Tf, N, method)
-
-# Plot the Cartesian trajectory
-trr.plot_cartesian_trajectory(cartesian_traj, Tf, title='Cartesian Trajectory')
-
-# Plot the end-effector trajectory
-trr.plot_ee_trajectory(forward_dynamics_result, Tf, title='End-Effector Trajectory')
+if __name__ == "__main__":
+    main()
