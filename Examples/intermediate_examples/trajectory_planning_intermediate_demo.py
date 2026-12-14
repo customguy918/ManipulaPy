@@ -13,7 +13,7 @@ This demo showcases advanced trajectory planning capabilities including:
 - CPU vs GPU performance benchmarking
 - Collision-aware planning via the potential-field path planner
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 Licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
 """
 

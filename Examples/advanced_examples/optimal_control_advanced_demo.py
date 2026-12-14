@@ -24,7 +24,7 @@ IAE score, names the winner on each metric, and saves comparison plots next to
 this file. It auto-detects CUDA and degrades gracefully to the CPU fallback
 path, so it runs cleanly on machines without a GPU.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 Licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
 """
 

@@ -5,7 +5,7 @@ URDF Geometry Utilities
 
 Mesh loading and primitive geometry handling.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 from .mesh_loader import MeshData, load_mesh

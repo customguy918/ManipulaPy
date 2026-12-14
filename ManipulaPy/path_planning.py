@@ -8,7 +8,7 @@ The trajectory planning implementation now lives in the ManipulaPy.planning
 package (ManipulaPy.planning.trajectory_planning). This module is kept so that
 the historical import path ManipulaPy.path_planning keeps working unchanged.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 Licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
 
 This file is part of ManipulaPy.

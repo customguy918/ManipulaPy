@@ -6,7 +6,7 @@ Scene Module - Multi-Robot Support
 Provides a Scene class for managing multiple robots in a shared workspace.
 Supports base transforms, namespacing, and world-frame kinematics.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 from dataclasses import dataclass, field

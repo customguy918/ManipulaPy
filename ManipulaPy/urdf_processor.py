@@ -14,7 +14,7 @@ The processor uses the native ManipulaPy URDF parser which provides:
 - Multi-robot scene management
 - URDF modification and calibration
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 
 This file is part of ManipulaPy.
 

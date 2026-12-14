@@ -212,7 +212,7 @@ Development install
 
 .. code-block:: bash
 
-   git clone https://github.com/boelnasr/ManipulaPy.git
+   git clone https://github.com/customguy918/ManipulaPy.git
    cd ManipulaPy
    pip install -e ".[dev]"
 

@@ -12,7 +12,7 @@ normalized with the caller-selected active array backend; NumPy remains the proc
 default. Plotting and tuning utilities convert only at declared host boundaries, and
 response metrics return their public Python scalars after backend-native operations.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 Licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
 
 This file is part of ManipulaPy.

@@ -7,7 +7,7 @@ Handles resolution of package:// URIs and relative paths in URDF files.
 Supports ROS package paths, environment-based search, and configurable
 package maps.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 import json

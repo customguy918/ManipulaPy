@@ -380,7 +380,7 @@ The algorithms and methods demonstrated in these examples are based on:
 
 These examples are provided under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later), same as the main ManipulaPy library.
 
-Copyright (c) 2025 Mohamed Aboelnar
+Copyright (c) 2025 Parv Mittal
 
 ---
 

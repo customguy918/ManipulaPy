@@ -13,7 +13,7 @@ Tests core functionality:
 - Scene (multi-robot support)
 - Modifiers
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 import warnings

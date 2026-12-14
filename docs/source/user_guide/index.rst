@@ -358,7 +358,7 @@ Each guide ships complete, runnable examples. If something still does not work:
 
 1. Check the :doc:`../api/index` for exact signatures and defaults.
 
-2. Search the `GitHub issue tracker <https://github.com/boelnasr/ManipulaPy/issues>`_
+2. Search the `GitHub issue tracker <https://github.com/customguy918/ManipulaPy/issues>`_
    for the error you are seeing.
 
 3. Open a new issue with a minimal reproducing script, your Python version,

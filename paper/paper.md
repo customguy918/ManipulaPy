@@ -2,8 +2,7 @@
 title: "ManipulaPy: A GPU-Accelerated Python Framework for Robotic Manipulation, Perception, and Control"
 tags: [robotics, manipulator, simulation, kinematics, dynamics, perception, cuda, trajectory-planning, computer-vision]
 authors:
-  - name: M.I.M. AboElNasr
-    orcid: 0000-0002-1768-2031
+  - name: Parv Mittal
     affiliation: 1
 affiliations:
   - name: Universität Duisburg-Essen

@@ -51,7 +51,7 @@ sys.path.insert(0, PROJECT_ROOT)          # so `import ManipulaPy` works
 
 # ── Project info ─────────────────────────────────────────
 project   = "ManipulaPy"
-author    = "Mohamed Aboelnar"
+author    = "Parv Mittal"
 copyright = f"{datetime.datetime.now().year}, {author}"
 # Read version dynamically from the package to stay in sync
 try:
@@ -148,7 +148,7 @@ html_theme_options = {
 for _name, _mod, _opts in [
     ("pydata_sphinx_theme", "pydata_sphinx_theme", {
         "extra": {
-            "github_url": "https://github.com/boelnasr/ManipulaPy",
+            "github_url": "https://github.com/customguy918/ManipulaPy",
             "navbar_start": ["navbar-logo"],
             "navbar_center": ["navbar-nav"],
             "navbar_end": ["theme-switcher", "navbar-icon-links"],
@@ -191,7 +191,6 @@ html_short_title = "ManipulaPy"
 html_static_path = ["_static"]
 html_css_files = ["custom.css"]
 html_js_files = ["motion.js"]
-html_baseurl = "https://manipulapy.readthedocs.io/en/latest/"
 
 # Better HTML output options
 html_show_sourcelink = True
@@ -215,7 +214,7 @@ latex_documents = [
         'index',                    # master document (source file)
         'manipulapy.tex',          # output .tex filename  
         'ManipulaPy Documentation', # CLEAN title (no special chars)
-        'Mohamed Aboelnar',        # author
+        'Parv Mittal',        # author
         'manual',                  # document class
     ),
 ]
@@ -297,8 +296,8 @@ intersphinx_mapping = {
 # External links shortcuts (only if extension is available)
 if "sphinx.ext.extlinks" in extensions:
     extlinks = {
-        "issue": ("https://github.com/boelnasr/ManipulaPy/issues/%s", "issue #%s"),
-        "pull": ("https://github.com/boelnasr/ManipulaPy/pull/%s", "PR #%s"),
+        "issue": ("https://github.com/customguy918/ManipulaPy/issues/%s", "issue #%s"),
+        "pull": ("https://github.com/customguy918/ManipulaPy/pull/%s", "PR #%s"),
         "pypi": ("https://pypi.org/project/%s/", "%s"),
         "wiki": ("https://en.wikipedia.org/wiki/%s", "%s"),
     }
@@ -315,7 +314,6 @@ if _optional_extensions.get("sphinx_copybutton", False):
 
 # OpenGraph / Social Media (only if extension is available)
 if _optional_extensions.get("sphinxext.opengraph", False):
-    ogp_site_url = "https://manipulapy.readthedocs.io/"
     ogp_site_name = "ManipulaPy Documentation"
     ogp_description_length = 200
     ogp_type = "website"
@@ -409,3 +407,5 @@ def setup(app) -> None:
         print(f"❌ Unexpected error: {e}")
     
     print("="*50 + "\n")
+
+

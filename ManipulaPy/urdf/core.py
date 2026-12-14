@@ -6,7 +6,7 @@ URDF Core Class
 Main URDF class providing forward kinematics, ManipulaPy integration,
 and visualization capabilities.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 from collections import OrderedDict

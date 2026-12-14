@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Have a usage question? Please check the [documentation](https://manipulapy.readthedocs.io/) and the [Examples](https://github.com/boelnasr/ManipulaPy/tree/main/Examples) first. For open-ended discussion, consider using GitHub Discussions instead.
+        Have a usage question? Please check the [Examples](https://github.com/customguy918/ManipulaPy/tree/main/Examples) first. For open-ended discussion, consider using GitHub Discussions instead.
   - type: textarea
     id: question
     attributes:

@@ -14,7 +14,7 @@ it is intentionally minimal. Signatures mirror NumPy semantics so an
 existing ``np.<name>(...)`` call can be swapped for ``backend.<name>(...)``
 without changing arguments. No method mutates its input.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 
 This file is part of ManipulaPy.
 

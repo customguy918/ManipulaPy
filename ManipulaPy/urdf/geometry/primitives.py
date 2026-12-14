@@ -5,7 +5,7 @@ Primitive Geometry Generation
 
 Generate vertices and faces for box, cylinder, sphere primitives.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 from typing import Tuple

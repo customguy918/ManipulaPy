@@ -851,5 +851,6 @@ Additional Resources
 
 For issues and questions:
 
-- GitHub Issues: `ManipulaPy Issues <https://github.com/boelnasr/ManipulaPy/issues>`_
-- Documentation: `ManipulaPy Docs <https://boelnasr.github.io/ManipulaPy/>`_
+- GitHub Issues: `ManipulaPy Issues <https://github.com/customguy918/ManipulaPy/issues>`_
+- Documentation: `ManipulaPy Docs <https://customguy918.github.io/ManipulaPy/>`_
+

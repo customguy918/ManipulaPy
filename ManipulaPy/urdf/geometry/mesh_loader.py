@@ -5,7 +5,7 @@ Mesh File Loader
 
 Load mesh files (STL, OBJ, DAE) with optional trimesh fallback.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 import logging

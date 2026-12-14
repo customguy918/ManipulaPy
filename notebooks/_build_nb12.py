@@ -25,7 +25,7 @@ cells = [
         "# 12 · Differentiable Robotics\n"
         "\n"
         "[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]"
-        "(https://colab.research.google.com/github/boelnasr/ManipulaPy/blob/notebooks/tutorials/"
+        "(https://colab.research.google.com/github/customguy918/ManipulaPy/blob/notebooks/tutorials/"
         "notebooks/12_differentiable_robotics.ipynb)\n"
         "\n"
         "> **ManipulaPy teaching course — advanced appendix.** This notebook is not a step in "
@@ -75,7 +75,7 @@ cells = [
         "# Cloud bootstrap (no-op when running locally from the repo).\n"
         "import sys\n"
         'if "google.colab" in sys.modules:\n'
-        "    !git clone -q https://github.com/boelnasr/ManipulaPy.git\n"
+        "    !git clone -q https://github.com/customguy918/ManipulaPy.git\n"
         "    %cd ManipulaPy/notebooks\n"
         "    !pip install -q -e ..\n"
         '    print("Colab setup complete.")'
@@ -670,8 +670,7 @@ cells = [
         "4. K. M. Lynch and F. C. Park, *Modern Robotics: Mechanics, Planning, and Control*, "
         "Cambridge University Press, 2017. — Chapters 3 and 5 for the $se(3)$ log and the "
         "twist/pose-derivative identity used in section 2.\n"
-        "5. ManipulaPy backend guide — https://manipulapy.readthedocs.io/ (User Guide → "
-        "Backends) · source — https://github.com/boelnasr/ManipulaPy\n"
+        "Source — https://github.com/customguy918/ManipulaPy\n"
     ),
 ]
 

@@ -17,7 +17,7 @@ keeps numeric work off the Numba CUDA kernel path regardless of the JAX
 platform, which is a separate acceleration route. JAX arrays are immutable, so
 every operation here allocates a new array; nothing is updated in place.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 
 This file is part of ManipulaPy.
 

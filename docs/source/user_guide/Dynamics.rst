@@ -1364,7 +1364,7 @@ For further exploration, consider experimenting with:
 The ManipulaPy dynamics module provides a solid foundation for both research and practical robotics applications, with the flexibility to extend and customize for specific needs.
 
 .. note::
-   For the latest updates and additional examples, visit the ManipulaPy documentation at https://manipulapy.readthedocs.io/
+   For the latest updates and additional examples, visit the ManipulaPy repository at https://github.com/customguy918/ManipulaPy
 
 .. seealso::
    **Related Documentation:**

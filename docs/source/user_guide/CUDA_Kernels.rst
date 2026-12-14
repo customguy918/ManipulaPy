@@ -1512,7 +1512,7 @@ The ManipulaPy CUDA Kernels module provides significant performance improvements
 
 The GPU acceleration is built into ManipulaPy's core modules like ``TrajectoryPlanning``, so you can benefit from it without changing your existing code - just install the CUDA dependencies and ManipulaPy will automatically use GPU acceleration when available.
 
-For additional support and advanced usage patterns, refer to the `ManipulaPy documentation <https://manipulapy.readthedocs.io>`_ and `GitHub repository <https://github.com/manipulapy/ManipulaPy>`_.
+For additional support and advanced usage patterns, refer to the `GitHub repository <https://github.com/customguy918/ManipulaPy>`_.
 
 API Reference
 ~~~~~~~~~~~~~~~~~

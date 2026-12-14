@@ -60,7 +60,7 @@ If you want to contribute or modify the library:
 
 .. code-block:: bash
 
-   git clone https://github.com/boelnasr/ManipulaPy.git
+   git clone https://github.com/customguy918/ManipulaPy.git
    cd ManipulaPy
    pip install -e .[dev]
 
@@ -428,12 +428,12 @@ Getting Help
 ------------
 
 - Check the :doc:`../api/index` for exact signatures and defaults.
-- Report bugs on `GitHub Issues <https://github.com/boelnasr/ManipulaPy/issues>`_.
+- Report bugs on `GitHub Issues <https://github.com/customguy918/ManipulaPy/issues>`_.
 - Contact the maintainers for anything the issue tracker cannot cover.
 
 .. tip::
    Curious what changed in this release? See the
-   `changelog <https://github.com/boelnasr/ManipulaPy/blob/main/CHANGELOG.md>`_
+   `changelog <https://github.com/customguy918/ManipulaPy/blob/main/CHANGELOG.md>`_
    for highlights — the unified compute backends and differentiable core math in
    v1.4, and the lightweight default install with ``[simulation]``, ``[urdf]``,
    ``[vision]`` and ``[ml]`` extras introduced in v1.3.2.

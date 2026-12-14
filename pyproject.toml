@@ -11,7 +11,7 @@ build-backend = "setuptools.build_meta"
 name = "ManipulaPy"
 version = "1.4.2"
 authors = [
-    { name = "Mohamed Aboelnasr", email = "aboelnasr1997@gmail.com" },
+    { name = "Parv Mittal", email = "parvmittalofficial@gmail.com" },
 ]
 description = "Differentiable, GPU-accelerated robotic manipulator analysis and control — kinematics, dynamics, planning and control on NumPy, CuPy, PyTorch, or JAX"
 readme = "README.md"
@@ -208,12 +208,11 @@ test-full = ["ManipulaPy[dev]"]  # Main package already includes everything
 test-ci = ["ManipulaPy[ci,vision-headless]"]
 
 [project.urls]
-Homepage = "https://github.com/boelnasr/ManipulaPy"
-Documentation = "https://manipulapy.readthedocs.io/"
-Repository = "https://github.com/boelnasr/ManipulaPy.git"
-"Bug Tracker" = "https://github.com/boelnasr/ManipulaPy/issues"
-"Changelog" = "https://github.com/boelnasr/ManipulaPy/blob/main/CHANGELOG.md"
-"Funding" = "https://github.com/sponsors/boelnasr"
+Homepage = "https://github.com/customguy918/ManipulaPy"
+Repository = "https://github.com/customguy918/ManipulaPy.git"
+"Bug Tracker" = "https://github.com/customguy918/ManipulaPy/issues"
+"Changelog" = "https://github.com/customguy918/ManipulaPy/blob/main/CHANGELOG.md"
+"Funding" = "https://github.com/sponsors/customguy918"
 
 # ------------------------------------------------------------------
 [tool.setuptools.packages.find]
@@ -659,3 +658,4 @@ commands =
     flake8 ManipulaPy/
     mypy ManipulaPy/
 """
+

@@ -14,7 +14,7 @@ Performance Note:
 
     For production use, the Vision class provides better model lifecycle management.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 Licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
 
 This file is part of ManipulaPy.

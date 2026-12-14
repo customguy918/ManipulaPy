@@ -9,7 +9,7 @@ backend package registers it lazily behind an import probe (see
 ``ManipulaPy/backend/__init__.py``) so that ManipulaPy remains importable on
 machines with only NumPy installed.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 
 This file is part of ManipulaPy.
 

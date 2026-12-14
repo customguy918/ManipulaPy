@@ -6,7 +6,7 @@ URDF Data Types
 Dataclass definitions for URDF elements, optimized for ManipulaPy.
 Designed for ManipulaPy's native URDF parser.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 from dataclasses import dataclass, field

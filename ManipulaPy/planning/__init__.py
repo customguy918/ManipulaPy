@@ -8,7 +8,7 @@ This module provides optimized trajectory planning capabilities including joint
 and Cartesian space trajectory generation with CUDA acceleration and collision
 avoidance.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 Licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
 
 This file is part of ManipulaPy.

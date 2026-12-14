@@ -7,7 +7,7 @@ Advanced-user entry points that construct or compare
 so that module holds only the planner class and its runtime-compatibility
 machinery.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 Licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
 """
 

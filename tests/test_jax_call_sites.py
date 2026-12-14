@@ -23,7 +23,7 @@ NumPy-in/NumPy-out path of ``_clip_to_limits`` must not be routed through the
 backend, and the SLSQP/ConvexHull boundaries must not leak a JAX array into
 host code.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 Licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
 """
 

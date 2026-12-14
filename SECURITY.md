@@ -25,9 +25,9 @@ Please **do not** open a public GitHub issue for security vulnerabilities.
 Instead, report them privately using one of the following:
 
 - **GitHub Security Advisories** — use the
-  ["Report a vulnerability"](https://github.com/boelnasr/ManipulaPy/security/advisories/new)
+  ["Report a vulnerability"](https://github.com/customguy918/ManipulaPy/security/advisories/new)
   button on the repository's Security tab (preferred).
-- **Email** — `aboelnasr1997@gmail.com`.
+- **Email** — `parvmittalofficial@gmail.com`.
 
 When reporting, please include:
 

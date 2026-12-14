@@ -7,7 +7,7 @@ A malicious URDF must not be able to escape the robot-description directory
 via a relative or ``package://`` mesh filename. Explicit ``file://`` URIs and
 explicit absolute paths remain honored by design.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 

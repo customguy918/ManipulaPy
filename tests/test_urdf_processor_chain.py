@@ -8,7 +8,7 @@ value per Slist column, in robot_data["joint_names"] order), not the whole
 URDF's actuated-joint vector. Joint values are radians / metres; transforms
 are world (root link) frame.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 import shutil

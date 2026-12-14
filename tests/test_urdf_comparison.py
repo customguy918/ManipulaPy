@@ -7,7 +7,7 @@ Exercise the built-in ManipulaPy URDF parser without legacy parser backends.
 
 Phase 7: Final Integration Testing
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 from pathlib import Path

@@ -32,7 +32,7 @@ when the annotation is edited and does not change when NumPy changes its repr,
 so freezing it alongside the canonical signature restores the lost signal
 without reintroducing the cross-version false positives.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 Licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
 """
 

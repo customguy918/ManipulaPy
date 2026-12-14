@@ -22,7 +22,7 @@ The example is CUDA-aware but degrades gracefully to CPU: no GPU is required.
 Usage:
     python control_comparison_intermediate_demo.py
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 Licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
 """
 

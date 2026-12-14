@@ -7,7 +7,7 @@ This module provides classes and functions for manipulator dynamics analysis
 including mass matrix computation, Coriolis forces, gravity compensation, and
 inverse/forward dynamics.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 Licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
 
 This file is part of ManipulaPy.

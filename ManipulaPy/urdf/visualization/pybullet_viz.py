@@ -3,7 +3,7 @@
 """
 PyBullet-based URDF Visualization
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 import time

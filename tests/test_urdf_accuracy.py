@@ -6,7 +6,7 @@ URDF Parser Accuracy Tests
 Compare native ManipulaPy URDF parser against PyBullet reference
 to verify numerical accuracy of FK, dynamics, and properties.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 import json

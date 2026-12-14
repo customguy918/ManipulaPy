@@ -3,16 +3,14 @@ message: "If you use ManipulaPy in your research, please cite the JOSS paper (se
 title: "ManipulaPy: A GPU-accelerated Python toolkit for manipulator kinematics, dynamics, planning, control, and simulation"
 type: software
 authors:
-  - family-names: AboElNasr
-    given-names: "M. I. M."
-    email: aboelnasr1997@gmail.com
-    orcid: "https://orcid.org/0000-0002-1768-2031"
+  - family-names: Mittal
+    given-names: "Parv"
+    email: parvmittalofficial@gmail.com
     affiliation: "Universität Duisburg-Essen"
 version: 1.4.2
 date-released: "2026-10-13"
 license: AGPL-3.0-or-later
-repository-code: "https://github.com/boelnasr/ManipulaPy"
-url: "https://manipulapy.readthedocs.io/"
+repository-code: "https://github.com/customguy918/ManipulaPy"
 doi: 10.5281/zenodo.17323204  # concept DOI — resolves to the latest archived version on Zenodo
 keywords:
   - robotics
@@ -29,9 +27,8 @@ preferred-citation:
   type: article
   title: "ManipulaPy: A GPU-Accelerated Python Framework for Robotic Manipulation, Perception, and Control"
   authors:
-    - family-names: AboElNasr
-      given-names: "M. I. M."
-      orcid: "https://orcid.org/0000-0002-1768-2031"
+    - family-names: Mittal
+      given-names: "Parv"
       affiliation: "Universität Duisburg-Essen"
   journal: "Journal of Open Source Software"
   year: 2025
@@ -42,3 +39,5 @@ preferred-citation:
   doi: "10.21105/joss.08490"
   publisher:
     name: "The Open Journal"
+
+

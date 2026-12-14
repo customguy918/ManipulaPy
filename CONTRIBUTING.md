@@ -131,7 +131,7 @@ runner. Repository variable `GPU_RUNNER_ENABLED` is the assignment precondition:
 
 Fork pull requests never receive a self-hosted runner, even when
 `GPU_RUNNER_ENABLED=true`: every GPU job also requires the pull request head
-repository to equal `boelnasr/ManipulaPy`. Run fork contributions only on the
+repository to equal `customguy918/ManipulaPy`. Run fork contributions only on the
 hosted CPU and non-TPU regression jobs until their changes have landed on a
 trusted branch.
 
@@ -175,15 +175,15 @@ gcloud iam workload-identity-pools create github \
 gcloud iam workload-identity-pools providers create-oidc github-manipulapy \
   --project="$PROJECT_ID" --location=global \
   --workload-identity-pool=github \
-  --display-name="boelnasr/ManipulaPy releases" \
+  --display-name="customguy918/ManipulaPy releases" \
   --issuer-uri="https://token.actions.githubusercontent.com" \
   --attribute-mapping="google.subject=assertion.sub,attribute.repository=assertion.repository,attribute.ref=assertion.ref" \
-  --attribute-condition="assertion.repository == 'boelnasr/ManipulaPy' && (assertion.ref == 'refs/heads/release/v1.4' || assertion.ref.startsWith('refs/tags/v1.4'))"
+  --attribute-condition="assertion.repository == 'customguy918/ManipulaPy' && (assertion.ref == 'refs/heads/release/v1.4' || assertion.ref.startsWith('refs/tags/v1.4'))"
 
 gcloud iam service-accounts add-iam-policy-binding "$SERVICE_ACCOUNT" \
   --project="$PROJECT_ID" \
   --role="roles/iam.workloadIdentityUser" \
-  --member="principalSet://iam.googleapis.com/projects/${PROJECT_NUMBER}/locations/global/workloadIdentityPools/github/attribute.repository/boelnasr/ManipulaPy"
+  --member="principalSet://iam.googleapis.com/projects/${PROJECT_NUMBER}/locations/global/workloadIdentityPools/github/attribute.repository/customguy918/ManipulaPy"
 
 gcloud billing budgets create \
   --billing-account="$BILLING_ACCOUNT_ID" \
@@ -197,7 +197,7 @@ gcloud billing budgets create \
 Confirm the service account has only `roles/tpu.admin`,
 `roles/compute.viewer`, and `roles/iam.serviceAccountUser` at the project level,
 plus `roles/iam.workloadIdentityUser` on the service account. The provider
-condition must remain exactly repository `boelnasr/ManipulaPy` and either branch
+condition must remain exactly repository `customguy918/ManipulaPy` and either branch
 `refs/heads/release/v1.4` or tag prefix `refs/tags/v1.4`.
 
 Create these GitHub repository variables (Settings → Secrets and variables →

@@ -7,7 +7,7 @@ Before 1.4.2 an emoji banner was printed to stdout at import, which raised
 UnicodeEncodeError on a Windows cp1252 console and crashed the import. The
 greeting now goes to stderr as plain ASCII, unless MANIPULAPY_QUIET=1.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 import os

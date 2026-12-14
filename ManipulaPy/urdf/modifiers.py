@@ -6,7 +6,7 @@ URDF Modifiers Module
 Provides tools for programmatic modification of URDF models,
 including calibration, payload simulation, and parameter adjustment.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 import json

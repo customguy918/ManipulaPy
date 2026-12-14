@@ -20,7 +20,7 @@ Example:
     >>> manipulator = robot.to_serial_manipulator()
     >>> robot.show()
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 from .core import URDF

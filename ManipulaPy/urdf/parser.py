@@ -5,7 +5,7 @@ URDF XML Parser
 
 Robust XML parsing for URDF files. Handles malformed XML gracefully.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 import logging

@@ -1,6 +1,6 @@
 # ManipulaPy Documentation Makefile
 # Robust Sphinx documentation build system
-# Copyright (c) 2025 Mohamed Aboelnar
+# Copyright (c) 2025 Parv Mittal
 
 # =============================================================================
 # Configuration

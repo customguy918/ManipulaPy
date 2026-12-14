@@ -11,7 +11,7 @@ caller-selected active array backend; NumPy remains the default. Plotting and tu
 are explicit host-only boundaries, while response metrics return Python scalars after
 backend-native array operations.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 Licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
 
 This file is part of ManipulaPy.

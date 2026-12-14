@@ -25,7 +25,7 @@ cells = [
         "# 03 · Velocity Kinematics and the Jacobian\n"
         "\n"
         "[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]"
-        "(https://colab.research.google.com/github/boelnasr/ManipulaPy/blob/notebooks/tutorials/"
+        "(https://colab.research.google.com/github/customguy918/ManipulaPy/blob/notebooks/tutorials/"
         "notebooks/03_velocity_kinematics_jacobians.ipynb)\n"
         "\n"
         "> **ManipulaPy teaching course — notebook 3 of 11.** Running robot: Franka Panda.\n"
@@ -47,7 +47,7 @@ cells = [
         "# Cloud bootstrap (no-op when running locally from the repo).\n"
         "import sys\n"
         'if "google.colab" in sys.modules:\n'
-        "    !git clone -q https://github.com/boelnasr/ManipulaPy.git\n"
+        "    !git clone -q https://github.com/customguy918/ManipulaPy.git\n"
         "    %cd ManipulaPy/notebooks\n"
         "    !pip install -q -e ..\n"
         '    print("Colab setup complete.")'
@@ -351,8 +351,7 @@ cells = [
         "3. B. Siciliano, L. Sciavicco, L. Villani, and G. Oriolo, *Robotics: Modelling, "
         "Planning and Control*, Springer, 2009. — Redundancy resolution and the "
         "pseudoinverse.\n"
-        "4. ManipulaPy documentation — https://manipulapy.readthedocs.io/ · "
-        "source — https://github.com/boelnasr/ManipulaPy\n"
+        "Source — https://github.com/customguy918/ManipulaPy\n"
     ),
 ]
 

@@ -5,7 +5,7 @@ URDF Visualization
 
 Lazy-loaded visualization using trimesh or PyBullet.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 from typing import TYPE_CHECKING, Dict, Optional, Union

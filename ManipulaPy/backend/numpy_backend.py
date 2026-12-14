@@ -7,7 +7,7 @@ The default :class:`ArrayBackend` implementation. Every method is a thin
 forward to the corresponding NumPy primitive, preserving NumPy semantics so
 call sites can dispatch through the backend without behavioural change.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 
 This file is part of ManipulaPy.
 

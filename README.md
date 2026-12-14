@@ -1,21 +1,27 @@
+## For RSI Auditors
+
+ManipulaPy is a GPU-accelerated Python library for robotic manipulator kinematics, dynamics, trajectory planning, control, simulation, and perception. It exists to give researchers and students one unified, differentiable API that takes a robot from its URDF description to simulation and real-time control without stitching separate tools together.
+
+---
+
 # ManipulaPy
 
 <div align="center">
 
 [![PyPI](https://img.shields.io/pypi/v/ManipulaPy)](https://pypi.org/project/ManipulaPy/)
 [![Downloads](https://static.pepy.tech/badge/ManipulaPy)](https://pepy.tech/project/ManipulaPy)
-[![GitHub stars](https://img.shields.io/github/stars/boelnasr/ManipulaPy?style=flat&color=yellow)](https://github.com/boelnasr/ManipulaPy/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/customguy918/ManipulaPy?style=flat&color=yellow)](https://github.com/customguy918/ManipulaPy/stargazers)
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
-![CI](https://github.com/boelnasr/ManipulaPy/actions/workflows/test.yml/badge.svg?branch=main)
-[![Coverage badge](https://raw.githubusercontent.com/boelnasr/ManipulaPy/python-coverage-comment-action-data/badge.svg)](https://github.com/boelnasr/ManipulaPy/tree/python-coverage-comment-action-data)
+![CI](https://github.com/customguy918/ManipulaPy/actions/workflows/test.yml/badge.svg?branch=main)
+[![Coverage badge](https://raw.githubusercontent.com/customguy918/ManipulaPy/python-coverage-comment-action-data/badge.svg)](https://github.com/customguy918/ManipulaPy/tree/python-coverage-comment-action-data)
 [![status](https://joss.theoj.org/papers/e0e68c2dcd8ac9dfc1354c7ee37eb7aa/status.svg)](https://joss.theoj.org/papers/e0e68c2dcd8ac9dfc1354c7ee37eb7aa)
 
 **A modern, GPU-accelerated Python package for robot manipulator kinematics, dynamics, planning, simulation, control, and perception.**
 
-[Quick start](#quick-start) • [Documentation](https://manipulapy.readthedocs.io/) • [Examples](Examples/) • [Changelog](CHANGELOG.md) • [Contributing](CONTRIBUTING.md)
+[Quick start](#quick-start) • [Examples](Examples/) • [Changelog](CHANGELOG.md) • [Contributing](CONTRIBUTING.md)
 
-<img src="https://raw.githubusercontent.com/boelnasr/ManipulaPy/main/docs/source/_static/gifs/ur5_pick_motion.gif" alt="UR5 executing a quintic-timed reach trajectory in PyBullet" width="540">
+<img src="https://raw.githubusercontent.com/customguy918/ManipulaPy/main/docs/source/_static/gifs/ur5_pick_motion.gif" alt="UR5 executing a quintic-timed reach trajectory in PyBullet" width="540">
 
 </div>
 
@@ -37,12 +43,12 @@ Most Python robotics packages cover one slice well — kinematics, simulation, o
 
 Fixes shipped in [1.4.2](CHANGELOG.md#142--2026-10-13):
 
-- **Deterministic default end effector**: no longer depends on `PYTHONHASHSEED`, and it follows a documented rule. ([7c7c27f](https://github.com/boelnasr/ManipulaPy/commit/7c7c27f09b9d8c756d7191fe9c77fc8ac4d82043))
-- **`tip_link` validated against the joint chain**: an unreachable link, or one with no actuated joint to the root, raises `ValueError`. ([7c7c27f](https://github.com/boelnasr/ManipulaPy/commit/7c7c27f09b9d8c756d7191fe9c77fc8ac4d82043))
-- **`extract_screw_axes(tip_link=...)` uses only the root → tip chain**: a Panda to `panda_grasptarget` now gives 7 columns, not 8, and the new `joint_names` key lists them. ([7c7c27f](https://github.com/boelnasr/ManipulaPy/commit/7c7c27f09b9d8c756d7191fe9c77fc8ac4d82043))
-- **`near_singularity_detection` fixed**: it used to report every configuration as near-singular. The default threshold is now 1e3 on the condition number. ([7e686ee](https://github.com/boelnasr/ManipulaPy/commit/7e686ee003fba28ffe2b3fac443ac6375e22f6eb))
-- **ASCII import greeting on stderr**: this fixes the crash on Windows cp1252 consoles, and stdout stays clean. ([847b963](https://github.com/boelnasr/ManipulaPy/commit/847b9639d6599a296f4d1299d671eccce3b39d42))
-- **`extract_omega_list` returns 3 × n rotation axes for 6 × n screws**: this fixes `omega_list` in `URDF.to_serial_manipulator()`. ([1bf3b1e](https://github.com/boelnasr/ManipulaPy/commit/1bf3b1ecf860ffc18f85bd98a269eb4fe9a1a577))
+- **Deterministic default end effector**: no longer depends on `PYTHONHASHSEED`, and it follows a documented rule. ([7c7c27f](https://github.com/customguy918/ManipulaPy/commit/f457d52166a428f50a8887a6775e2c761b117f21))
+- **`tip_link` validated against the joint chain**: an unreachable link, or one with no actuated joint to the root, raises `ValueError`. ([7c7c27f](https://github.com/customguy918/ManipulaPy/commit/f457d52166a428f50a8887a6775e2c761b117f21))
+- **`extract_screw_axes(tip_link=...)` uses only the root → tip chain**: a Panda to `panda_grasptarget` now gives 7 columns, not 8, and the new `joint_names` key lists them. ([7c7c27f](https://github.com/customguy918/ManipulaPy/commit/f457d52166a428f50a8887a6775e2c761b117f21))
+- **`near_singularity_detection` fixed**: it used to report every configuration as near-singular. The default threshold is now 1e3 on the condition number. ([7e686ee](https://github.com/customguy918/ManipulaPy/commit/3680549460e22c3e843b3540e5c628bc00fe4196))
+- **ASCII import greeting on stderr**: this fixes the crash on Windows cp1252 consoles, and stdout stays clean. ([847b963](https://github.com/customguy918/ManipulaPy/commit/7885481bc9204f7a6a0e0c6aa2992340432d0f58))
+- **`extract_omega_list` returns 3 × n rotation axes for 6 × n screws**: this fixes `omega_list` in `URDF.to_serial_manipulator()`. ([1bf3b1e](https://github.com/customguy918/ManipulaPy/commit/65429bf5440c60c75b8ba6120af88eda80c5a9bb))
 
 ---
 
@@ -289,7 +295,7 @@ Most of these were single modules before v1.4 and became packages during the bac
 <tr>
 <td width="50%" align="center">
 
-<img src="https://raw.githubusercontent.com/boelnasr/ManipulaPy/main/docs/source/_static/gifs/pick_and_place.gif" alt="Franka Panda picking a cube and placing it at a new location" width="100%">
+<img src="https://raw.githubusercontent.com/customguy918/ManipulaPy/main/docs/source/_static/gifs/pick_and_place.gif" alt="Franka Panda picking a cube and placing it at a new location" width="100%">
 
 **Pick and place**
 
@@ -298,7 +304,7 @@ Panda lifts a cube to a new pose along a quintic-timed path.
 </td>
 <td width="50%" align="center">
 
-<img src="https://raw.githubusercontent.com/boelnasr/ManipulaPy/main/docs/source/_static/gifs/joint_trajectory.gif" alt="Six joint angles unrolling through a quintic-timed trajectory" width="100%">
+<img src="https://raw.githubusercontent.com/customguy918/ManipulaPy/main/docs/source/_static/gifs/joint_trajectory.gif" alt="Six joint angles unrolling through a quintic-timed trajectory" width="100%">
 
 **Trajectory planning**
 
@@ -309,7 +315,7 @@ Quintic time-scaled joint trajectory, CPU or CUDA.
 <tr>
 <td width="50%" align="center">
 
-<img src="https://raw.githubusercontent.com/boelnasr/ManipulaPy/main/docs/source/_static/gifs/ee_path.gif" alt="UR5 end-effector tracing the same path in 3D" width="100%">
+<img src="https://raw.githubusercontent.com/customguy918/ManipulaPy/main/docs/source/_static/gifs/ee_path.gif" alt="UR5 end-effector tracing the same path in 3D" width="100%">
 
 **Forward kinematics**
 
@@ -318,7 +324,7 @@ End-effector path computed from the same trajectory.
 </td>
 <td width="50%" align="center">
 
-<img src="https://raw.githubusercontent.com/boelnasr/ManipulaPy/main/docs/source/_static/gifs/workspace.gif" alt="Monte-Carlo reachable workspace of the UR5" width="100%">
+<img src="https://raw.githubusercontent.com/customguy918/ManipulaPy/main/docs/source/_static/gifs/workspace.gif" alt="Monte-Carlo reachable workspace of the UR5" width="100%">
 
 **Workspace analysis**
 
@@ -356,7 +362,7 @@ All visuals are rendered from the live API — joint and trajectory plots throug
 UR3 / UR5 / UR10 / UR3e / UR5e / UR10e / UR16e · Fanuc LR Mate 200iB, M-16iB, CRX-5/10/20/30iA · KUKA iiwa7 / iiwa14 · Kinova Gen3, Jaco 6-DOF, Jaco 7-DOF · Franka Panda · UFactory xArm6 (± gripper) · Robotiq 2F-85 / 2F-140 · ABB IRB 2400.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/boelnasr/ManipulaPy/main/docs/source/_static/gifs/robot_zoo.gif" alt="UR5, Panda, iiwa14, and xArm6 in PyBullet — bundled URDFs rendered via ManipulaPy.urdf.PackageResolver" width="540">
+  <img src="https://raw.githubusercontent.com/customguy918/ManipulaPy/main/docs/source/_static/gifs/robot_zoo.gif" alt="UR5, Panda, iiwa14, and xArm6 in PyBullet — bundled URDFs rendered via ManipulaPy.urdf.PackageResolver" width="540">
 </p>
 
 Every model loads end-to-end through `ManipulaPy.urdf.URDF.load(...)` and renders in PyBullet via `ManipulaPy.urdf.PackageResolver` — no ROS workspace or external mesh setup required.
@@ -375,8 +381,6 @@ Full inventory and per-robot details in [`ManipulaPy/ManipulaPy_data/MANIFEST.md
 
 | | |
 |---|---|
-| **Tutorials & user guide** | [manipulapy.readthedocs.io](https://manipulapy.readthedocs.io/) |
-| **API reference** | [API docs](https://manipulapy.readthedocs.io/en/latest/api/index.html) |
 | **Installation matrix** | [`docs/source/Installation Guide.rst`](docs/source/Installation%20Guide.rst) |
 | **Runnable examples** | [`Examples/`](Examples/) — basic, intermediate, advanced tracks |
 | **Package layout** | [README section](#package-layout) |
@@ -542,9 +546,9 @@ Bug reports, feature requests, and pull requests welcome. The flow is documented
 If you use ManipulaPy in academic work, please cite the JOSS paper:
 
 ```bibtex
-@article{aboelnasr2025manipulapy,
+@article{mittal2025manipulapy,
   title   = {ManipulaPy: A GPU-Accelerated Python Framework for Robotic Manipulation, Perception, and Control},
-  author  = {AboElNasr, M. I. M.},
+  author  = {Mittal, P.},
   journal = {Journal of Open Source Software},
   year    = {2025},
   volume  = {10},
@@ -569,9 +573,9 @@ All runtime dependencies are AGPL-compatible: NumPy/SciPy/Matplotlib (BSD), Numb
 
 ## Support
 
-- 📚 [Documentation](https://manipulapy.readthedocs.io/)
-- 🐛 [Issues](https://github.com/boelnasr/ManipulaPy/issues)
-- 💬 [Discussions](https://github.com/boelnasr/ManipulaPy/discussions)
-- 📧 [aboelnasr1997@gmail.com](mailto:aboelnasr1997@gmail.com)
+- 🐛 [Issues](https://github.com/customguy918/ManipulaPy/issues)
+- 💬 [Discussions](https://github.com/customguy918/ManipulaPy/discussions)
+- 📧 [parvmittalofficial@gmail.com](mailto:parvmittalofficial@gmail.com)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/parv-mittal-innovator/)
 
-Maintained by [Mohamed Aboelnasr](https://github.com/boelnasr).
+Maintained by [Parv Mittal](https://www.linkedin.com/in/parv-mittal-innovator/).

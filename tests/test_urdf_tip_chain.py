@@ -11,7 +11,7 @@ Covers the 1.4.2 fixes:
 PyBullet is the independent reference for FK and Jacobians (world frame,
 metres / radians, q = joint angles of panda_joint1..7).
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 import os

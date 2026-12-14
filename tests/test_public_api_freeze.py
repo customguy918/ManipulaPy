@@ -21,7 +21,7 @@ asserts equality per symbol, printing a readable unified diff naming the symbol
 and which facet (signature / annotation source / return type / shape / dtype)
 drifted.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 Licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
 """
 

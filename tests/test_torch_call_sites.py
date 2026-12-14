@@ -16,7 +16,7 @@ of call sites kept NumPy-array idioms that torch tensors do not provide:
 These tests run the real migrated code paths under ``use_backend("torch")`` and
 compare against the NumPy backend wherever a value comparison is meaningful.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 Licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
 """
 

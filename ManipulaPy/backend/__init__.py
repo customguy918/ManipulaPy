@@ -22,7 +22,7 @@ The active-backend reference and the registry are guarded by a single
 re-entrant lock. There is one active backend at a time, shared across all
 threads; there is no per-call backend argument and no thread-local stack.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 
 This file is part of ManipulaPy.
 

@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 """SO(3) rotation-group utilities.
 
-Copyright (c) 2025 Mohamed Aboelnasr. Licensed under AGPL-3.0-or-later.
+Copyright (c) 2025 Parv Mittal. Licensed under AGPL-3.0-or-later.
 """
 
 from math import pi

@@ -5,7 +5,7 @@ Xacro Macro Processor
 
 Processes Xacro files (XML macros) to generate standard URDF XML.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 import logging

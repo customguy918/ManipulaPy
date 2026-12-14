@@ -157,14 +157,14 @@ an offline runner has already been assigned, so this variable is the assignment
 precondition, not a fallback.
 
 Fork pull requests never receive the self-hosted runner regardless: every GPU
-job additionally requires the PR head repository to equal `boelnasr/ManipulaPy`.
+job additionally requires the PR head repository to equal `customguy918/ManipulaPy`.
 
 ### 1.5 Verify
 
 Push to `release/v1.4` and confirm all four previously-skipped jobs now run:
 
 ```bash
-gh api repos/boelnasr/ManipulaPy/actions/runs/<RUN_ID>/jobs \
+gh api repos/customguy918/ManipulaPy/actions/runs/<RUN_ID>/jobs \
   -q '.jobs[] | "\(.conclusion)\t\(.name)"'
 ```
 

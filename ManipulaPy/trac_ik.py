@@ -9,7 +9,7 @@ module is kept as a compatibility shim so the historical import path
 ``from ManipulaPy.trac_ik import ...`` keeps working unchanged. It re-exports
 the full public namespace of ``ManipulaPy.kinematics.trac_ik``.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 Licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
 
 This file is part of ManipulaPy.

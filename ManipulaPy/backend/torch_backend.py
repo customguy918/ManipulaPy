@@ -17,7 +17,7 @@ It defaults to the CPU device and ``gpu_capable = False`` so a CPU-default Torch
 backend never routes numeric work to the Numba CUDA kernels; the numerics match
 NumPy because floating-point construction is forced to ``float64`` on CPU.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 
 This file is part of ManipulaPy.
 

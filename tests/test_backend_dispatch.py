@@ -7,7 +7,7 @@ error handling), the NumPy backend round-trip and math surface, CuPy
 lazy registration, and protocol completeness between base.py and the
 concrete implementations.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 Licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
 """
 

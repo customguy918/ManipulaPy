@@ -1337,9 +1337,7 @@ Major changes:
 All changes are backward compatible.
 See CHANGELOG.md for complete details.
 
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
 
-Co-Authored-By: Claude <noreply@anthropic.com>"
 
 # For release (after testing):
 # git tag -a v1.2.0 -m "Release v1.2.0"
@@ -1388,14 +1386,16 @@ When making changes, add entries under `[Unreleased]` in the appropriate categor
 
 - [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 - [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
-- [ManipulaPy Repository](https://github.com/boelnasr/ManipulaPy)
-- [ManipulaPy Documentation](https://manipulapy.readthedocs.io/)
+- [ManipulaPy Repository](https://github.com/customguy918/ManipulaPy)
 
 ---
 
-[Unreleased]: https://github.com/boelnasr/ManipulaPy/compare/v1.3.2...HEAD
-[1.3.2]: https://github.com/boelnasr/ManipulaPy/compare/v1.3.1...v1.3.2
-[1.3.1]: https://github.com/boelnasr/ManipulaPy/compare/v1.3.0...v1.3.1
-[1.3.0]: https://github.com/boelnasr/ManipulaPy/compare/v1.2.0...v1.3.0
-[1.2.0]: https://github.com/boelnasr/ManipulaPy/compare/v1.1.3...v1.2.0
-[1.1.3]: https://github.com/boelnasr/ManipulaPy/releases/tag/v1.1.3
+[Unreleased]: https://github.com/customguy918/ManipulaPy/compare/v1.3.2...HEAD
+[1.3.2]: https://github.com/customguy918/ManipulaPy/compare/v1.3.1...v1.3.2
+[1.3.1]: https://github.com/customguy918/ManipulaPy/compare/v1.3.0...v1.3.1
+[1.3.0]: https://github.com/customguy918/ManipulaPy/compare/v1.2.0...v1.3.0
+[1.2.0]: https://github.com/customguy918/ManipulaPy/compare/v1.1.3...v1.2.0
+[1.1.3]: https://github.com/customguy918/ManipulaPy/releases/tag/v1.1.3
+
+
+

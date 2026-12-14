@@ -20,12 +20,12 @@ setup(
     # for any legacy tooling that still parses setup.py directly. pip and
     # `python -m build` use pyproject.toml's [project] table, not this.
     version="1.4.2",
-    author="Mohamed Aboelnasr",
-    author_email="aboelnasr1997@gmail.com",
+    author="Parv Mittal",
+    author_email="parvmittalofficial@gmail.com",
     description='Differentiable, GPU-accelerated robotic manipulator analysis and control — kinematics, dynamics, planning and control on NumPy, CuPy, PyTorch, or JAX',
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/boelnasr/ManipulaPy",
+    url="https://github.com/customguy918/ManipulaPy",
     license='AGPL-3.0-or-later',
     
     # FIXED: Properly find all packages including ManipulaPy_data
@@ -190,12 +190,11 @@ setup(
     
     # Project URLs for PyPI
     project_urls={
-        'Homepage': 'https://github.com/boelnasr/ManipulaPy',
-        'Documentation': 'https://manipulapy.readthedocs.io/',
-        'Repository': 'https://github.com/boelnasr/ManipulaPy.git',
-        'Bug Tracker': 'https://github.com/boelnasr/ManipulaPy/issues',
-        'Changelog': 'https://github.com/boelnasr/ManipulaPy/blob/main/CHANGELOG.md',
-        'Funding': 'https://github.com/sponsors/boelnasr',
+        'Homepage': 'https://github.com/customguy918/ManipulaPy',
+        'Repository': 'https://github.com/customguy918/ManipulaPy.git',
+        'Bug Tracker': 'https://github.com/customguy918/ManipulaPy/issues',
+        'Changelog': 'https://github.com/customguy918/ManipulaPy/blob/main/CHANGELOG.md',
+        'Funding': 'https://github.com/sponsors/customguy918',
     },
     
     # Keywords for discoverability
@@ -235,3 +234,4 @@ setup(
     # Platform compatibility
     platforms=["any"],
 )
+

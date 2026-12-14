@@ -12,7 +12,7 @@ This package uses lazy loading to minimize import time. Modules are loaded only 
     - Heavy modules (vision, simulation, control) load on demand
 
 License: GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 import os
@@ -21,7 +21,7 @@ from typing import Any, Dict, List, Optional
 
 # Package metadata (always available, no imports)
 __version__ = "1.4.2"
-__author__ = "Mohamed Aboelnasr"
+__author__ = "Parv Mittal"
 __license__ = "AGPL-3.0-or-later"
 
 # ---------------------------------------------------------------------

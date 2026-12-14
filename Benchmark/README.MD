@@ -907,9 +907,9 @@ schedule.every().day.at("02:00").do(run_performance_check)
 
 ### Getting Help
 
-- **🐛 Issues**: [Report benchmark-specific issues](https://github.com/boelnasr/ManipulaPy/issues)
+- **🐛 Issues**: [Report benchmark-specific issues](https://github.com/customguy918/ManipulaPy/issues)
 - **💡 Feature Requests**: Suggest new benchmark capabilities
-- **📧 Contact**: [aboelnasr1997@gmail.com](mailto:aboelnasr1997@gmail.com)
+- **📧 Contact**: [parvmittalofficial@gmail.com](mailto:parvmittalofficial@gmail.com)
 
 ### Contributing Improvements
 
@@ -937,7 +937,7 @@ schedule.every().day.at("02:00").do(run_performance_check)
 
 *Essential tools for maintaining quality and performance in your robotics applications*
 
-[⭐ Star on GitHub](https://github.com/boelnasr/ManipulaPy) • [📖 Main Documentation](https://manipulapy.readthedocs.io/) • [🚀 Get Started](../README.md)
+[⭐ Star on GitHub](https://github.com/customguy918/ManipulaPy) • [🚀 Get Started](../README.md)
 
 </div>
 ```
@@ -1274,9 +1274,9 @@ python accuracy_benchmark.py --test-kinematics --verbose
 ## 📞 Support
 
 For benchmark-related questions:
-- **Issues**: [GitHub Issues](https://github.com/boelnasr/ManipulaPy/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/boelnasr/ManipulaPy/discussions)
-- **Email**: [aboelnasr1997@gmail.com](mailto:aboelnasr1997@gmail.com)
+- **Issues**: [GitHub Issues](https://github.com/customguy918/ManipulaPy/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/customguy918/ManipulaPy/discussions)
+- **Email**: [parvmittalofficial@gmail.com](mailto:parvmittalofficial@gmail.com)
 
 ---
 

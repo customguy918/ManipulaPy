@@ -16,7 +16,7 @@ The planner auto-selects GPU acceleration when CUDA is available and falls
 back to a CPU implementation otherwise, so this demo runs unchanged on a
 headless CPU-only machine.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 Licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
 """
 

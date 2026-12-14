@@ -23,7 +23,7 @@ Example:
     >>> urdf_path = get_robot_urdf('panda')
     >>> urdf_path = get_robot_urdf('iiwa14')
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 import os

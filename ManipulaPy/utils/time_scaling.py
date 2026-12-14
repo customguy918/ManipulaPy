@@ -6,7 +6,7 @@ Time-Scaling Utilities - ManipulaPy
 Trajectory time-scaling functions (cubic and quintic) used to parameterize
 motion between waypoints.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 
 This file is part of ManipulaPy.
 

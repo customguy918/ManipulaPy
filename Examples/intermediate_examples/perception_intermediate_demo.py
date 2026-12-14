@@ -20,7 +20,7 @@ The demo runs cleanly headless (no display, no GPU, no camera). PyBullet is used
 in DIRECT mode and YOLO is pinned to CPU so it never crashes on a GPU-less box.
 All plots are saved next to this script.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 Licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
 """
 

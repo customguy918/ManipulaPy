@@ -6,7 +6,7 @@ URDF Validation Module
 Validates URDF structure for cycles, multiple roots, disconnected links,
 and other common issues.
 
-Copyright (c) 2025 Mohamed Aboelnasr
+Copyright (c) 2025 Parv Mittal
 """
 
 import logging
